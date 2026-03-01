@@ -1,0 +1,6 @@
+[submodule "SW_Automatizado_Parte1"]
+	path = SW_Automatizado_Parte1
+	url = https://github.com/paulorumi/SW_Automatizado_Parte1.git
+[submodule "VPN_FGTvsPA_parte2"]
+	path = VPN_FGTvsPA_parte2
+	url = https://github.com/paulorumi/VPN_FGTvsPA_parte2.git
